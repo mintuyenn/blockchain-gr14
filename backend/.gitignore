@@ -1,0 +1,32 @@
+# 1. Các thư viện phụ thuộc (Rất nặng, không bao giờ up lên)
+node_modules/
+
+# 2. Các file cấu hình và bảo mật (QUAN TRỌNG NHẤT)
+.env
+.env.local
+.env.production
+# Không up file chứa Private Key của ví Admin
+secrets.json
+
+# 3. Các file log (Dùng để fix lỗi local, không cần up)
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+temp/
+
+# 5. Thư mục build (Nếu bạn dùng TypeScript)
+dist/
+build/
+
+# 6. Các file của hệ điều hành và IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 7. File database local (Nếu bạn dùng SQLite hoặc backup MongoDB)
+*.db
+*.sqlite
